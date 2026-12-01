@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.mogulog",
+      "sha256_cert_fingerprints": [
+        "5E:20:96:A8:9E:21:40:D1:4D:24:98:78:F3:1A:04:A0:09:1E:48:BC:6C:13:9D:38:FC:4D:0E:BC:98:30:92:81"
+      ]
+    }
+  }
+]
